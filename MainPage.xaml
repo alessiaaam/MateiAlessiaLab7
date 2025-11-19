@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MateiAlessiaLab7.MainPage"
+             Title="Pagina Mea">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="20" VerticalOptions="Center">
+
+            <Image Source="android_pink.png"
+                   HeightRequest="200"
+                   Aspect="AspectFit" />
+
+            <Label Text="Aplicatia MAUI - Alessia Matei"
+                   FontSize="28"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold"
+                   TextColor="HotPink" />
+
+            <Label Text="Pagina mea personalizată pentru laboratorul 7"
+                   FontSize="18"
+                   HorizontalOptions="Center"
+                   TextColor="DeepPink" />
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Click me"
+                SemanticProperties.Hint="Counts the number of times you click"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
